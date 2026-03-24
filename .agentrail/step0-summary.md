@@ -1,0 +1,1 @@
+Project scaffolded with Cargo.toml, research docs, and agentrail saga
